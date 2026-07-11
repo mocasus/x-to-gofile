@@ -1,0 +1,10 @@
+{
+  "name": "x-to-gofile",
+  "version": "1.0.0",
+  "description": "One-command X/Twitter video → gofile.io (lifetime + video player) → WhatsApp delivery. No auth needed.",
+  "bin": { "x2gofile": "./combo.js" },
+  "keywords": ["twitter", "x", "video", "download", "gofile", "upload", "whatsapp", "hermes-agent"],
+  "author": "mocasus",
+  "license": "MIT",
+  "repository": "github:mocasus/x-to-gofile"
+}
